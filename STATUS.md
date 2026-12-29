@@ -16,6 +16,7 @@ Never infer current affiliate commercial truth merely from links already present
 
 ## Known items
 
+- `privacy.html` is the privacy policy of the Meta app that publishes the posts (Allen, 2026-12-30). The app settings link to it, so keep the address.
 - `index.html` still has three Trip.com flight links (Tokyo, Seoul, Bangkok). Deployed copy, not verified commercial truth.
 - Recent posts promote routes not on the page (e.g. Okinawa). Align the route list only when Affiliate Marketing supplies official Link Builder links; Allen agreed 2026-12-05 to align it in passing then.
 - Post images accumulate in git history here, even after they become unused.
